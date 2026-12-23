@@ -50,4 +50,6 @@ for REPO_NAME in ${REPOS[@]}; do
         done
 done
 
+printf '%s\n' "$(date +%s)" > "$BASE_DIR/lastsync"
+
 rm /tmp/eweos-sync
